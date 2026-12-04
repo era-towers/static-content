@@ -9,21 +9,35 @@ Against the Darkmaster - The Classic Game of Fantasy Adventure is a trademark of
 
 ====== Version History =====
 
->> 2026-08-20
+>> 2026-12-03
+
+- Initial version of the Creature Workshop module.
 
 - Added RMC power point formula based on stat bonus.
+
+- Added filter to the Adventuring module event log.
 
 - Added reminder of maximum background option cost in the corresponding step of the Character Creation module.
 
 - RMC: Redesigned stat generation and assignment steps of the Character Creation module.
 
-- RMFRP: Redesigned iniative dialog, which now shows all combatants at once and allows rolling initative for all at once.
+- RMFRP: Redesigned initiative dialog, which now shows all combatants at once and allows rolling initiative for all at once.
 
-- RMU: The button to roll initative for all combatants will now only affect those that have not yet rolled.
+- RMFRP: The spell dialog in Character Status and Gaming Table modules will now also list the roll required to obtain an Absolute Success.
+
+- RMU: Stats power level, profession power level and maximum talent cost can be configured during character creation, independent from the default values for the gaming group.
+
+- RMU: The button to roll initiative for all combatants will now only affect those that have not yet rolled.
 
 - Fixed: Changing the attack percentage or bonus modifier in the attack dialog no longer resets the selected attack distance.
 
 - Fixed: Deriving an attack from a skill that is already bound will now be prevented correctly.
+
+- Fixed: Training Package XMLs will now take priority over those from book packages.
+
+- Fixed: The attack API is answering requests again.
+
+- Fixed: Characters now refuse to load when a skill is bound to itself.
 
 >> 2026-06-28
 

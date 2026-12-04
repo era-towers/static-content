@@ -1,0 +1,280 @@
+div.developmentChoices
+{
+	height: calc(100vh - 2em);
+	width: 15vw;
+	float: left;
+}
+
+div.developmentChoices select
+{
+	width: 100%;
+	overflow: auto;
+}
+
+div.developmentChoices select:first-child
+{
+	height: 100%;
+}
+
+div.developmentChoices > fieldset.filteredOptions
+{
+  padding-top: 0px;
+  padding-bottom: 3px;
+  padding-left: 3px;
+  padding-right: 6px;
+  margin: 0px;
+  margin-bottom: 2px;
+}
+
+div.developmentChoices > select:only-child
+{
+	height: calc(100vh - 12.5em);
+}
+
+div.developmentChoices:not(.singleFilter) > fieldset.filteredOptions
+{
+	height: 5em;
+}
+
+div.developmentChoices.singleFilter > div.filteredOptions:nth-child(2)
+{
+	height: calc(100vh - 4.5em);
+}
+
+div.developmentChoices > div.filteredOptions:nth-child(2)
+{
+	height: calc(100vh - 8em);
+}
+
+div.developmentChoices > fieldset.filteredOptions > input.filteredOptions
+{
+	width: 98%;
+	margin-top: 2px;
+}
+
+div.developmentChoice div.backgroundOption fieldset
+{
+	text-align: justify;
+    height: 20em;
+    overflow: auto;
+}
+
+div.developmentChoice
+{
+	margin-left: 16vw;
+	height: calc(100vh - 12em);
+	width: 84vw;
+}
+
+div.developmentChoice h2, h3
+{
+	margin-top: 0px;
+	margin-bottom: 3px;
+}
+
+fieldset.creatureStatistics
+{
+	width: 38vw;
+    min-height: 157px;
+    display: inline-block;
+    margin-right: 1vw;
+	margin-top: 1vh;
+    vertical-align: top;
+}
+
+fieldset.creatureStatistics:last-of-type
+{
+	width: 78.7vw;
+    margin-right: 0;
+}
+
+label.creatureStatistics
+{
+    width: 15vw;
+    display: inline-block;
+    vertical-align: top;
+    font-variant: small-caps;
+    font-size: medium;
+    margin-bottom: 8px;
+}
+
+span.creatureStatistics
+{
+	width: 15vw;
+	display: inline-block;
+    text-align: center;
+}
+
+table.creatureStatistics
+{
+	width: 100%;
+}
+
+table.creatureStatistics > thead 
+{
+    font-size: small;
+    text-align: left;
+}
+
+td.numericColumn, th.numericColumn
+{
+	text-align: center;
+	width: 80px;
+}
+
+td.buttonColumn
+{
+    width: 25px;
+}
+
+td.mainColumn
+{
+    font-variant: small-caps;
+}
+
+button.createVariant
+{
+    width: 150px;
+    height: 40px;
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    font-size: larger;
+	cursor: pointer;
+	box-shadow: 15px 15px 16px 2px rgba(0,0,0,0.2);
+}
+
+button.createVariant:hover
+{
+    border: 1px solid #654b24;
+    background: #654b24 url(Images/darkBrownGrain.png) 50% 50% repeat;
+	color: white;
+}
+
+div.ui-dialog-content label.creatureStatistics
+{
+	width: 190px;
+}
+
+div.ui-dialog-content input.creatureStatistics
+{
+	width: 106px;
+	margin-right: 20px;
+}
+
+div.ui-dialog-content input.creatureStatistics:only-of-type
+{
+	width: 240px;
+}
+
+div.ui-dialog-content input.creatureStatistics[type=number]
+{
+	text-align: right;
+}
+
+div.ui-dialog-content select.creatureStatistics
+{
+	width: 248px;
+}
+
+div.ui-dialog-content textarea.creatureStatistics
+{
+	width: 98%;
+    height: 125px;
+}
+
+div.ui-dialog-content fieldset.creatureStatistics
+{
+	width: 590px;
+}
+
+div.ui-dialog-content >  form.creatureStatistics
+{
+	width: 1280px;
+}
+
+button.ui-button-icon-only
+{
+    height: 20px;
+    width: 20px;
+    display: block;
+    padding: 0px;
+}
+
+fieldset.willow
+{
+	border: none;
+    width: 430px;
+}
+
+fieldset.willow > label
+{
+    width: 180px;
+    display: inline-block;
+    font-variant: small-caps;
+    font-size: medium;
+    margin-bottom: 8px;
+}
+
+fieldset.willow > input
+{
+	float:right;
+    width: 240px;
+}
+
+fieldset.willow > input[type=number]
+{
+	text-align: right;
+}
+
+fieldset.willow > select
+{
+	float:right;
+    width: 248px;
+}
+
+button.addElement.ui-widget
+{
+    font-size: smaller;
+    margin-top: 12px;
+    font-weight: normal;
+}
+
+input.uploadedFileField
+{
+    position: relative;
+    width: 98px;
+    height: 98px;
+    opacity: 0;
+	z-index: 1;
+	cursor: pointer;
+}
+
+div.creatureAvatar
+{
+    float: right;
+    width: 100px;
+    height: 100px;
+}
+
+div.creatureAvatar > div
+{
+    width: 100%;
+    margin-top: -100px;
+}
+
+div.creatureAvatar img
+{
+    width: 100%;
+    height: auto;
+}
+
+span.creatureAvatar
+{
+    display: inline-block;
+    width: 100%;
+    font-size: small;
+    text-align: center;
+    cursor: default;
+    background: none;
+}

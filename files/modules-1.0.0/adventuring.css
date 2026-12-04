@@ -149,6 +149,12 @@ select.adventureFileNames
 	height: 160px;
 }
 
+input.adventureLog
+{
+    margin-bottom: 4px;
+    width: 98%;
+}
+
 /* ---- COMBAT ACTIONS ---- */
 
 div.changeCurrentActionDeclarationButtons > span {
