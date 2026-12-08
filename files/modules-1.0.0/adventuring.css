@@ -152,7 +152,7 @@ select.adventureFileNames
 input.adventureLog
 {
     margin-bottom: 4px;
-    width: 98%;
+    width: 92%;
 }
 
 /* ---- COMBAT ACTIONS ---- */
@@ -1366,7 +1366,16 @@ input.spellFilter
 
 span.numberOfCastings
 {
-	float: right;
+    display: inline-block;
+    margin-top: 4px;
+    margin-bottom: 4px;
+    margin-left: 4px;
+    margin-right: 30px;
+}
+
+span.numberOfCastings > input
+{
+    margin-left: 6px;
 }
 
 div.spellCastingSelection > div.spellSelection
@@ -1531,6 +1540,7 @@ span.spellCastingResolution > button.spellCastingResolution
 span.spell-failed
 {
 	background-image: url("Images/evil-book.png");
+    margin-left: 12px;
 }
 
 /*---- SPELL DETAILS ----*/

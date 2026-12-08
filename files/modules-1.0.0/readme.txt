@@ -9,13 +9,15 @@ Against the Darkmaster - The Classic Game of Fantasy Adventure is a trademark of
 
 ====== Version History =====
 
->> 2026-12-03
+>> 2026-12-08
 
 - Initial version of the Creature Workshop module.
 
+- Automatic spell castings can now indicate if they were cast at no cost, and all spell castings logged indicate when they were cast at no cost. Spells marked with parameter • are cast at no cost by default.
+
 - Added RMC power point formula based on stat bonus.
 
-- Added filter to the Adventuring module event log.
+- Added filter to the Adventuring module event log, using + to separate different conditions that must all be met, and | to separate alternative filters.
 
 - Added reminder of maximum background option cost in the corresponding step of the Character Creation module.
 
